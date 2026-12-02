@@ -9,8 +9,26 @@ else
     return task.wait(9e9)
 end
 
-getrenv().gcinfo = function()
-    return Random.new():NextInteger(5000, 20000)
-end
+pcall(function()
+    local Closure_0 = filtergc("function", {
+        StartLine = 4284,
+        IgnoreExecutor = true,
+    }, true)
+
+    local Closure_1 = filtergc("function", {
+        StartLine = 1063,
+        IgnoreExecutor = true,
+    }, true)
+
+    hookfunction(Closure_0, function()
+        return "Cancel"
+    end)
+
+    task.spawn(function()
+        while task.wait() do
+            Closure_1()
+        end
+    end)
+end)
 
 loadstring(game:HttpGet(Loadstring))()
