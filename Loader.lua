@@ -15,7 +15,7 @@ elseif game.GameId == 6035872082 then -- Rivals
 elseif game.GameId == 9112256336 then -- Vice City 2
     Loadstring = "https://api.luarmor.net/files/v4/loaders/b6d54dd6c6c20f8de8887396763cac3a.lua"
 elseif game.GameId == 10648640958 then -- Hood Rivals
-    Loadstring = "https://api.luarmor.net/files/v4/loaders/a69f8978f9cf23657fec23d16be33fca.lua"
+    Loadstring = "https://api.luarmor.net/files/v4/loaders/6a1c729a352dd82322d6b5090bf0efa6.lua"
     --[[
 elseif game.GameId == 7586521365 then -- Atlanta Trenches
     Loadstring = "https://api.luarmor.net/files/v4/loaders/407deee424806c74b7c74828ab179029.lua"
