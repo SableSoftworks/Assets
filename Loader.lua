@@ -21,9 +21,9 @@ elseif game.GameId == 7586521365 then -- Atlanta Trenches
     Loadstring = "https://api.luarmor.net/files/v4/loaders/407deee424806c74b7c74828ab179029.lua"
 elseif game.GameId == 7633926880 then -- Bloxstrike
     Loadstring = "https://api.luarmor.net/files/v4/loaders/766a52f4c3ba5aac494064881ca5ff95.lua"
-    ]]
 elseif game.GameId == 6726637224 then -- SLR
     Loadstring = "https://api.luarmor.net/files/v4/loaders/b3e039f1101cfbb6c0b936725b69db68.lua"
+    ]]
 elseif game.GameId == 6858584271 then -- PS2
     Loadstring = "https://api.luarmor.net/files/v4/loaders/158bb85083d52b8d1d20834fba212573.lua"
     --[[
