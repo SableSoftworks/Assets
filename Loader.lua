@@ -11,7 +11,7 @@ elseif game.GameId == 9112256336 then -- Vice City 2
 elseif game.GameId == 10648640958 then -- Hood Rivals
     Loadstring = "https://api.luarmor.net/files/v4/loaders/6a1c729a352dd82322d6b5090bf0efa6.lua"
 elseif game.GameId == 6858584271 then -- PS2
-    Loadstring = "https://api.luarmor.net/files/v4/loaders/158bb85083d52b8d1d20834fba212573.lua"
+    Loadstring = "https://api.luarmor.net/files/v4/loaders/7d98d492946bbdf6a3174a276cc6b0dd.lua"
 elseif game.GameId == 7529591378 then -- Practical Basketball
     Loadstring = "https://api.luarmor.net/files/v4/loaders/c6c091dea645a8ac90ccadf1eb451d77.lua"
 elseif game.GameId == 10764627709 then -- Huss Valley
