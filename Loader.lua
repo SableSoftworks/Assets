@@ -37,7 +37,7 @@ elseif game.GameId == 10764627709 then -- Huss Valley
 elseif game.GameId == 10737656087 then -- TB3
     Loadstring = "https://api.luarmor.net/files/v4/loaders/82b1bbd3f214c7df1cc592321fb44aa2.lua"
 elseif game.GameId == 10773907070 then -- Rochess
-    Loadstring = "https://api.luarmor.net/files/v4/loaders/b03dfdd461d9ee25c1c061a446e88426.lua"
+    Loadstring = "https://api.luarmor.net/files/v4/loaders/ad9412e8f9504c62fc371e88cd08af94.lua"
 else
     game.Players.LocalPlayer:Kick("Sable | this game is not supported!")
     return task.wait(9e9)
