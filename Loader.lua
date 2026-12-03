@@ -31,7 +31,7 @@ elseif game.GameId == 10769552054 then -- Urban Reload
     Loadstring = "https://api.luarmor.net/files/v4/loaders/c8da1fab8b4815e568e38f9f01723665.lua"
     ]]
 elseif game.GameId == 7529591378 then -- Practical Basketball
-    Loadstring = "https://api.luarmor.net/files/v4/loaders/a00d016a732d1b0e4d17d503889ba57f.lua"
+    Loadstring = "https://api.luarmor.net/files/v4/loaders/c6c091dea645a8ac90ccadf1eb451d77.lua"
 elseif game.GameId == 10764627709 then -- Huss Valley
     Loadstring = "https://api.luarmor.net/files/v4/loaders/8a653f024b21ea0f160e1346a345e2ef.lua"
 elseif game.GameId == 10737656087 then -- TB3
