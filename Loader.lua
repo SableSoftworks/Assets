@@ -35,7 +35,7 @@ elseif game.GameId == 7529591378 then -- Practical Basketball
 elseif game.GameId == 10764627709 then -- Huss Valley
     Loadstring = "https://api.luarmor.net/files/v4/loaders/6cf769d74f6edc962292a050d96c34a1.lua"
 elseif game.GameId == 10737656087 then -- TB3
-    Loadstring = "https://api.luarmor.net/files/v4/loaders/f4f6fc6c19200338e0afd1cea841bf08.lua"
+    Loadstring = "https://api.luarmor.net/files/v4/loaders/82b1bbd3f214c7df1cc592321fb44aa2.lua"
 elseif game.GameId == 10773907070 then -- Rochess
     Loadstring = "https://api.luarmor.net/files/v4/loaders/b03dfdd461d9ee25c1c061a446e88426.lua"
 else
