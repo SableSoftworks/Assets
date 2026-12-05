@@ -20,6 +20,8 @@ elseif game.GameId == 10737656087 then -- TB3
     Loadstring = "https://api.luarmor.net/files/v4/loaders/82b1bbd3f214c7df1cc592321fb44aa2.lua"
 elseif game.GameId == 10773907070 then -- Rochess
     Loadstring = "https://api.luarmor.net/files/v4/loaders/ad9412e8f9504c62fc371e88cd08af94.lua"
+elseif game.GameId == 10776176370 then -- RoCam
+    Loadstring = "https://api.luarmor.net/files/v4/loaders/3540ffb8cb82e11178b3b73712cc579f.lua"
 else
     game.Players.LocalPlayer:Kick("Sable | this game is not supported!")
     return task.wait(9e9)
